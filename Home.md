@@ -5,7 +5,7 @@ Index
 - try PHP, the first API
 - Project Structure & Class Concept
 - Database Management with phpMyAdmin
-- API Schema & Routing
+- API Structure & Routing
 - HTTP Request
 - JSON
 - jQuery
