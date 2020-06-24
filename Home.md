@@ -8,7 +8,6 @@ Index
 - API Structure & Routing
 - HTTP Request
 - JSON
-- jQuery
-  - call type [GET, POST, PUT, DELETE]
-  - callback
-  - HTTP Response
+- PHP create API
+- jQuery call API
+- PHP call API
