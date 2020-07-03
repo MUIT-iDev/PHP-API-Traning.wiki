@@ -17,3 +17,5 @@
 * Postman : เครื่องมือสำหรับทดสอบ API ที่เราสร้าง
 
 ![Postman](https://github.com/MUIT-iDev/PHP-API-Traning/blob/master/api-07.png)
+
+Ref: https://github.com/MUIT-iDev/PHP-API-Traning/blob/master/PHP_Traning-02-Dev%20Tools.pdf
