@@ -22,6 +22,7 @@ echo 'Hello, MU';
 ![XAMPP Control Panel](https://github.com/MUIT-iDev/PHP-API-Traning/blob/master/api-09.png)
 
 3. สุดท้ายลองเรียกใช้ api ดังกล่าวดู โดยไปที่ browser แล้วระบุ url เป็น `http://localhost/your_project_folder/your_api_file.php` ก็จะได้ผลลัพธ์ดังภาพด้านล่าง
+
 ![first-api](https://github.com/MUIT-iDev/PHP-API-Traning/blob/master/api-10.png)
 
 API มันก็แค่นี้แหละ มีชื่อที่ใช้เรียกใช้งาน มีผลลัพธ์ที่ได้จากการเรียก API ให้ทำงาน จะซับซ้อนกว่านี้ก็จะมีพวกการส่งพารามิเตอร์ การใช้ HTTP Request Type ผสมไปกับการเรียก API หรือการทำ routing จาก url ซึ่งสิ่งเหล่านี้ เราจะได้ลองใช้กันในคอร์สนี้ครับ
